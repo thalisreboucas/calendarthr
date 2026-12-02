@@ -76,6 +76,8 @@ export interface Colors {
     holiday: string;
     /** Contorno do período de comparação. */
     compare: string;
+    /** Cor do mapa de calor (diferente do destaque, para não confundir com a seleção). */
+    heat: string;
 }
 
 export type Skin = "moderno" | "minimal" | "brutalista" | "vidro" | "suave";
@@ -178,7 +180,7 @@ export const THEMES: Record<string, { name: string; colors: Colors }> = {
         colors: {
             primary: "#000000", primarySoft: "#EBEBEB", onPrimary: "#FFFFFF",
             background: "#FFFFFF", surface: "#F5F5F5", text: "#000000",
-            muted: "#9A9A9A", border: "#E2E2E2", holiday: "#000000", compare: "#6B6B6B"
+            muted: "#9A9A9A", border: "#E2E2E2", holiday: "#000000", compare: "#6B6B6B", heat: "#7A7A7A"
         }
     },
     thrEscuro: {
@@ -186,7 +188,7 @@ export const THEMES: Record<string, { name: string; colors: Colors }> = {
         colors: {
             primary: "#FFFFFF", primarySoft: "#2A2A2A", onPrimary: "#000000",
             background: "#000000", surface: "#0F0F0F", text: "#FFFFFF",
-            muted: "#6E6E6E", border: "#2B2B2B", holiday: "#FFFFFF", compare: "#B5B5B5"
+            muted: "#6E6E6E", border: "#2B2B2B", holiday: "#FFFFFF", compare: "#B5B5B5", heat: "#9A9A9A"
         }
     },
     grafite: {
@@ -194,7 +196,7 @@ export const THEMES: Record<string, { name: string; colors: Colors }> = {
         colors: {
             primary: "#FFFFFF", primarySoft: "#333333", onPrimary: "#111111",
             background: "#1F1F1F", surface: "#262626", text: "#EDEDED",
-            muted: "#8A8A8A", border: "#333333", holiday: "#FFFFFF", compare: "#A8A8A8"
+            muted: "#8A8A8A", border: "#333333", holiday: "#FFFFFF", compare: "#A8A8A8", heat: "#9A9A9A"
         }
     },
     pwrClaro: {
@@ -202,7 +204,7 @@ export const THEMES: Record<string, { name: string; colors: Colors }> = {
         colors: {
             primary: "#FF5B00", primarySoft: "#FFE8DB", onPrimary: "#FFFFFF",
             background: "#FFFFFF", surface: "#F6F7FA", text: "#05244F",
-            muted: "#8A93A8", border: "#DDE1EA", holiday: "#3C58B4", compare: "#3C58B4"
+            muted: "#8A93A8", border: "#DDE1EA", holiday: "#3C58B4", compare: "#3C58B4", heat: "#3C58B4"
         }
     },
     pwrEscuro: {
@@ -210,7 +212,7 @@ export const THEMES: Record<string, { name: string; colors: Colors }> = {
         colors: {
             primary: "#FF5B00", primarySoft: "#4A2814", onPrimary: "#FFFFFF",
             background: "#1C1F26", surface: "#252932", text: "#F2F4F8",
-            muted: "#7D8597", border: "#383D49", holiday: "#7F96E8", compare: "#7F96E8"
+            muted: "#7D8597", border: "#383D49", holiday: "#7F96E8", compare: "#7F96E8", heat: "#7F96E8"
         }
     },
     azul: {
@@ -218,7 +220,7 @@ export const THEMES: Record<string, { name: string; colors: Colors }> = {
         colors: {
             primary: "#3C58B4", primarySoft: "#E3E8F7", onPrimary: "#FFFFFF",
             background: "#FFFFFF", surface: "#F4F6FB", text: "#05244F",
-            muted: "#8A93A8", border: "#DDE1EA", holiday: "#FF5B00", compare: "#FF5B00"
+            muted: "#8A93A8", border: "#DDE1EA", holiday: "#FF5B00", compare: "#FF5B00", heat: "#FF5B00"
         }
     },
     marinho: {
@@ -226,7 +228,7 @@ export const THEMES: Record<string, { name: string; colors: Colors }> = {
         colors: {
             primary: "#FF5B00", primarySoft: "#123766", onPrimary: "#FFFFFF",
             background: "#05244F", surface: "#0B2E5E", text: "#FFFFFF",
-            muted: "#8EA2C4", border: "#1D4377", holiday: "#FFB38A", compare: "#7FB2FF"
+            muted: "#8EA2C4", border: "#1D4377", holiday: "#FFB38A", compare: "#7FB2FF", heat: "#8EC5FF"
         }
     }
 };

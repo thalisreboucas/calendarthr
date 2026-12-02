@@ -591,7 +591,7 @@ export class Editor {
         const names: [keyof Colors, string][] = [
             ["primary", "Destaque (seleção)"], ["primarySoft", "Intervalo / hover"], ["onPrimary", "Texto sobre o destaque"],
             ["background", "Fundo"], ["surface", "Painel lateral"], ["text", "Texto"],
-            ["muted", "Texto secundário"], ["border", "Bordas"], ["holiday", "Feriados"], ["compare", "Período de comparação"]
+            ["muted", "Texto secundário"], ["border", "Bordas"], ["holiday", "Feriados"], ["compare", "Período de comparação"], ["heat", "Mapa de calor"]
         ];
         names.forEach(([k, label]) => {
             const r = this.row(g2, label);

@@ -2,6 +2,8 @@
 
 Visual personalizado do Power BI para seleção de datas, desenvolvido pela PWR Gestão.
 
+![Calendário THR: layout Completo](docs/img/completo.png)
+
 ## Recursos
 - 9 layouts: Completo, Só calendário, Compacto, Só botões, Ano e mês, Lista, Linha do tempo, Menu suspenso (nativo) e Pesquisa
 - 30 atalhos dinâmicos (Hoje, Este Mês, Últimos N dias/meses, Ano fiscal...), recalculados ao reabrir o relatório
@@ -11,6 +13,32 @@ Visual personalizado do Power BI para seleção de datas, desenvolvido pela PWR 
 - Mapa de calor por medida
 - Pesquisa por texto: `2025`, `nov 2025`, `15/11/2025`, `01/11 a 15/11/2025`, `1º tri 2025`, `últimos 30 dias`
 - Editor visual completo (menu ... do visual › Editar), 7 temas e 5 estilos
+
+## Exemplos
+
+**Comparação de períodos com mapa de calor.** Outubro (tracejado) comparado com novembro; a cor de cada dia mostra o faturamento.
+
+![Comparação e mapa de calor](docs/img/comparacao.png)
+
+**Ano e mês por trimestre**, com mapa de calor do faturamento mensal.
+
+![Ano e mês](docs/img/anoMes.png)
+
+**Linha do tempo**: clique ou arraste; troca entre ano, trimestre, mês, semana e dia.
+
+![Linha do tempo](docs/img/timeline.png)
+
+| Pesquisa por texto | Lista (ano › mês › dia) |
+|---|---|
+| ![Pesquisa](docs/img/pesquisa.png) | ![Lista](docs/img/lista.png) |
+
+**Temas e estilos**
+
+![Temas](docs/img/temas.png)
+
+**Editor visual** (menu ... do visual › Editar)
+
+![Editor](docs/img/editor.png)
 
 Detalhes de configuração em [GUIA_v1.1.md](GUIA_v1.1.md).
 

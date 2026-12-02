@@ -580,6 +580,7 @@ export class Picker {
         s.setProperty("--bd", c.border);
         s.setProperty("--hol", c.holiday);
         s.setProperty("--cmp", c.compare || c.holiday);
+        s.setProperty("--heatc", c.heat || c.primary);
         s.setProperty("--r", `${this.cfg.radius}px`);
         s.setProperty("--ff", `"${this.cfg.fontFamily}", "Segoe UI", sans-serif`);
         s.setProperty("--cbg", this.cfg.transparentBg ? "transparent" : c.background);

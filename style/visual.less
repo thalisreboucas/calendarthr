@@ -1681,14 +1681,15 @@
 .mb.cmp, .ymc.cmp { box-shadow: inset 0 0 0 1.5px var(--cmp); }
 .tl-u.cmp .tl-b { box-shadow: inset 0 -0.22em 0 var(--cmp); }
 
-// Mapa de calor: intensidade em --heat (12% a 90%) sobre a cor de destaque.
-.dc.heat:not(.rs):not(.re) .dn { background: color-mix(in srgb, var(--p) var(--heat), transparent); }
+// Mapa de calor: intensidade em --heat (12% a 90%) na cor --heatc (separada da seleção).
+// Itens selecionados mantêm o estilo de seleção; o calor aparece nos demais.
+.dc.heat:not(.rs):not(.re) .dn { background: color-mix(in srgb, var(--heatc) var(--heat), transparent); }
 .dc.heat.heat-hi:not(.rs):not(.re) .dn { color: var(--op); }
-.mb.heat:not(.on), .ymc.heat:not(.on) {
-    background-image: linear-gradient(color-mix(in srgb, var(--p) var(--heat), transparent), color-mix(in srgb, var(--p) var(--heat), transparent));
+.mb.heat:not(.on):not(.mid), .ymc.heat:not(.on):not(.mid) {
+    background-image: linear-gradient(color-mix(in srgb, var(--heatc) var(--heat), transparent), color-mix(in srgb, var(--heatc) var(--heat), transparent));
 }
-.mb.heat.heat-hi:not(.on), .ymc.heat.heat-hi:not(.on) { color: var(--op); }
-.tl-u.heat .tl-b { background: color-mix(in srgb, var(--p) var(--heat), transparent); }
+.mb.heat.heat-hi:not(.on):not(.mid), .ymc.heat.heat-hi:not(.on):not(.mid) { color: var(--op); }
+.tl-u.heat:not(.in) .tl-b { background: color-mix(in srgb, var(--heatc) var(--heat), transparent); }
 .tl-u.heat.heat-hi:not(.in) .tl-b { color: var(--op); }
 
 // Controle "Comparar com"
@@ -1722,6 +1723,7 @@
     &:focus-within { border-color: var(--p); svg { color: var(--p); } }
 }
 .srch-i {
+    text-align: left;
     flex: 1 1 auto; min-width: 0; border: 0; outline: 0; background: transparent;
     font: inherit; color: var(--tx); font-weight: 600;
     &::placeholder { color: var(--mu); font-weight: 400; }
@@ -1735,3 +1737,9 @@
     border: 1px solid var(--bd); border-radius: 999px; background: var(--sf); color: var(--tx);
     &:hover { border-color: var(--p); color: var(--p); }
 }
+
+// Com mapa de calor, o meio da seleção ganha contorno para não parecer um mês de valor baixo.
+.mb.heat.mid, .ymc.heat.mid { box-shadow: inset 0 0 0 2px var(--p); }
+.tl-u.heat.in:not(.rs):not(.re) .tl-b { box-shadow: inset 0 2px 0 var(--p), inset 0 -2px 0 var(--p); }
+.srch { padding: .45em .55em; box-sizing: border-box; }
+.srch .srch-box .srch-i { text-align: left; }

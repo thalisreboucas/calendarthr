@@ -4,7 +4,7 @@
         "displayName": "Calendário THR",
         "guid": "calendarthr323556095F23407AB9275E699103C662",
         "visualClassName": "Visual",
-        "version": "1.3.0.0",
+        "version": "1.3.1.0",
         "description": "Calendário para seleção de data e intervalo, com feriados, dias úteis, ano fiscal, comparação de períodos e mapa de calor.",
         "supportUrl": "https://pwrgestao.com",
         "gitHubUrl": ""
@@ -22,5 +22,5 @@
     "capabilities": "capabilities.json",
     "dependencies": null,
     "stringResources": [],
-    "version": "1.3.0.0"
+    "version": "1.3.1.0"
 }

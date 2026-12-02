@@ -9,4 +9,4 @@ _backup_*/
 
 # Pacotes gerados (publique pelos Releases do GitHub)
 dist/*.pbiviz
-!dist/CalendarioTHR-1.3.0.pbiviz
+!dist/CalendarioTHR-1.3.1.pbiviz
