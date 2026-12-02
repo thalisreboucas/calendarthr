@@ -1,0 +1,17 @@
+{
+		"version": "1.0.8.0",
+		"author": {"name":"Thalis Rebouças","email":"thalisreboucasdeoliveira@gmail.com"},
+		"resources": [
+			{
+				"resourceId": "rId0",
+				"sourceType": 5,
+				"file": "resources/calendarthr323556095F23407AB9275E699103C662.pbiviz.json"
+			}
+		],
+		"visual": {"name":"calendarthr","displayName":"Calendário THR","guid":"calendarthr323556095F23407AB9275E699103C662","visualClassName":"Visual","version":"1.0.8.0","description":"Calendário para seleção de data e intervalo, com feriados e seleção padrão.","supportUrl":"https://pwrgestao.com","gitHubUrl":""},
+		"metadata": {
+			"pbivizjson": {
+				"resourceId": "rId0"
+			}
+		}
+	}

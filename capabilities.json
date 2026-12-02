@@ -1,0 +1,349 @@
+{
+    "dataRoles": [
+        {
+            "displayName": "Data",
+            "name": "date",
+            "kind": "Grouping",
+            "description": "Coluna de data (ex.: 'Date'[Date]). Use a coluna, não a hierarquia de datas."
+        },
+        {
+            "displayName": "Feriado",
+            "name": "holiday",
+            "kind": "Measure",
+            "description": "Medida que retorna 1 nas datas de feriado"
+        },
+        {
+            "displayName": "Seleção padrão",
+            "name": "preset",
+            "kind": "Measure",
+            "description": "Medida que retorna 1 nas datas que devem vir selecionadas"
+        },
+        {
+            "displayName": "Mapa de calor",
+            "name": "heat",
+            "kind": "Measure",
+            "description": "Medida opcional (ex.: faturamento). Colore cada dia/mês pela intensidade do valor."
+        }
+    ],
+    "objects": {
+        "general": {
+            "properties": {
+                "filter": {
+                    "type": {
+                        "filter": true
+                    }
+                }
+            }
+        },
+        "aparencia": {
+            "properties": {
+                "layout": {
+                    "type": {
+                        "enumeration": [
+                            {
+                                "value": "editor",
+                                "displayName": "Igual ao editor"
+                            },
+                            {
+                                "value": "completo",
+                                "displayName": "Completo (atalhos + calendário)"
+                            },
+                            {
+                                "value": "calendario",
+                                "displayName": "Só calendário"
+                            },
+                            {
+                                "value": "compacto",
+                                "displayName": "Compacto (caixas de data)"
+                            },
+                            {
+                                "value": "botoes",
+                                "displayName": "Só botões"
+                            },
+                            {
+                                "value": "anoMes",
+                                "displayName": "Ano e mês"
+                            },
+                            {
+                                "value": "lista",
+                                "displayName": "Lista (ano › mês › dia)"
+                            },
+                            {
+                                "value": "timeline",
+                                "displayName": "Linha do tempo"
+                            },
+                            {
+                                "value": "menu",
+                                "displayName": "Menu suspenso (nativo)"
+                            },
+                            {
+                                "value": "pesquisa",
+                                "displayName": "Pesquisa (digitar data ou ano)"
+                            }
+                        ]
+                    }
+                },
+                "estilo": {
+                    "type": {
+                        "enumeration": [
+                            {
+                                "value": "editor",
+                                "displayName": "Igual ao editor"
+                            },
+                            {
+                                "value": "moderno",
+                                "displayName": "Moderno"
+                            },
+                            {
+                                "value": "minimal",
+                                "displayName": "Minimal"
+                            },
+                            {
+                                "value": "brutalista",
+                                "displayName": "Brutalista"
+                            },
+                            {
+                                "value": "vidro",
+                                "displayName": "Vidro"
+                            },
+                            {
+                                "value": "suave",
+                                "displayName": "Suave"
+                            }
+                        ]
+                    }
+                },
+                "tema": {
+                    "type": {
+                        "enumeration": [
+                            {
+                                "value": "editor",
+                                "displayName": "Igual ao editor"
+                            },
+                            {
+                                "value": "thrClaro",
+                                "displayName": "thr Branco"
+                            },
+                            {
+                                "value": "thrEscuro",
+                                "displayName": "thr Preto"
+                            },
+                            {
+                                "value": "grafite",
+                                "displayName": "Grafite"
+                            },
+                            {
+                                "value": "pwrClaro",
+                                "displayName": "PWR Claro"
+                            },
+                            {
+                                "value": "pwrEscuro",
+                                "displayName": "PWR Escuro"
+                            },
+                            {
+                                "value": "azul",
+                                "displayName": "Azul Corporativo"
+                            },
+                            {
+                                "value": "marinho",
+                                "displayName": "Marinho"
+                            }
+                        ]
+                    }
+                }
+            }
+        },
+        "suspenso": {
+            "properties": {
+                "ativo": {
+                    "type": {
+                        "bool": true
+                    }
+                },
+                "conteudo": {
+                    "type": {
+                        "enumeration": [
+                            {
+                                "value": "completo",
+                                "displayName": "Completo (atalhos + calendário)"
+                            },
+                            {
+                                "value": "calendario",
+                                "displayName": "Só calendário"
+                            },
+                            {
+                                "value": "lista",
+                                "displayName": "Lista (ano › mês › dia)"
+                            },
+                            {
+                                "value": "anoMes",
+                                "displayName": "Ano e mês"
+                            },
+                            {
+                                "value": "timeline",
+                                "displayName": "Linha do tempo"
+                            },
+                            {
+                                "value": "botoes",
+                                "displayName": "Só botões"
+                            }
+                        ]
+                    }
+                },
+                "posicao": {
+                    "type": {
+                        "enumeration": [
+                            {
+                                "value": "foco",
+                                "displayName": "Tela cheia, sem moldura (modo foco)"
+                            },
+                            {
+                                "value": "centro",
+                                "displayName": "Centro da tela (janela do Power BI)"
+                            },
+                            {
+                                "value": "abaixo",
+                                "displayName": "Logo abaixo do botão"
+                            }
+                        ]
+                    }
+                },
+                "meses": {
+                    "type": {
+                        "enumeration": [
+                            {
+                                "value": "editor",
+                                "displayName": "Igual ao editor"
+                            },
+                            {
+                                "value": "1",
+                                "displayName": "1 mês"
+                            },
+                            {
+                                "value": "2",
+                                "displayName": "2 meses lado a lado"
+                            }
+                        ]
+                    }
+                },
+                "largura": {
+                    "type": {
+                        "numeric": true
+                    }
+                },
+                "altura": {
+                    "type": {
+                        "numeric": true
+                    }
+                },
+                "rotulo": {
+                    "type": {
+                        "text": true
+                    }
+                }
+            }
+        },
+        "fundo": {
+            "properties": {
+                "transparente": {
+                    "type": {
+                        "bool": true
+                    }
+                }
+            }
+        },
+        "configuracao": {
+            "properties": {
+                "dica": {
+                    "type": {
+                        "text": true
+                    }
+                },
+                "codigo": {
+                    "type": {
+                        "text": true
+                    }
+                },
+                "preset": {
+                    "type": {
+                        "text": true
+                    }
+                },
+                "comparacao": {
+                    "type": {
+                        "text": true
+                    }
+                }
+            }
+        },
+        "editor": {
+            "properties": {
+                "config": {
+                    "type": {
+                        "text": true
+                    }
+                },
+                "preset": {
+                    "type": {
+                        "text": true
+                    }
+                }
+            }
+        }
+    },
+    "dataViewMappings": [
+        {
+            "conditions": [
+                {
+                    "date": {
+                        "max": 1
+                    },
+                    "holiday": {
+                        "max": 1
+                    },
+                    "preset": {
+                        "max": 1
+                    },
+                    "heat": {
+                        "max": 1
+                    }
+                }
+            ],
+            "categorical": {
+                "categories": {
+                    "for": {
+                        "in": "date"
+                    },
+                    "dataReductionAlgorithm": {
+                        "top": {
+                            "count": 30000
+                        }
+                    }
+                },
+                "values": {
+                    "select": [
+                        {
+                            "bind": {
+                                "to": "holiday"
+                            }
+                        },
+                        {
+                            "bind": {
+                                "to": "preset"
+                            }
+                        },
+                        {
+                            "bind": {
+                                "to": "heat"
+                            }
+                        }
+                    ]
+                }
+            }
+        }
+    ],
+    "advancedEditModeSupport": 2,
+    "supportsKeyboardFocus": true,
+    "privileges": [],
+    "supportsSynchronizingFilterState": true
+}
