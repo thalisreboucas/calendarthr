@@ -7,6 +7,4 @@ webpack.statistics.*.html
 # Cópias locais
 _backup_*/
 
-# Pacotes gerados (publique pelos Releases do GitHub)
-dist/*.pbiviz
-!dist/CalendarioTHR-1.3.1.pbiviz
+# Pacotes gerados: a pasta dist/ vai para o repositório
