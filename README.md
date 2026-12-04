@@ -42,9 +42,24 @@ Visual personalizado do Power BI para seleção de datas, desenvolvido pela PWR 
 
 Detalhes de configuração em [GUIA_v1.1.md](GUIA_v1.1.md).
 
+## Download
+**[Baixar o Calendário THR 1.3.1 (.pbiviz)](https://github.com/thalisreboucas/calendarthr/raw/main/dist/CalendarioTHR-1.3.1.pbiviz)**
+
+Versões anteriores:
+
+| Versão | Arquivo |
+|---|---|
+| 1.3.1 (mais recente) | [CalendarioTHR-1.3.1.pbiviz](https://github.com/thalisreboucas/calendarthr/raw/main/dist/CalendarioTHR-1.3.1.pbiviz) |
+| 1.3.0 | [CalendarioTHR-1.3.0.pbiviz](https://github.com/thalisreboucas/calendarthr/raw/main/dist/CalendarioTHR-1.3.0.pbiviz) |
+| 1.2.0 | [CalendarioTHR-1.2.0.pbiviz](https://github.com/thalisreboucas/calendarthr/raw/main/dist/CalendarioTHR-1.2.0.pbiviz) |
+| 1.1.0 | [CalendarioTHR-1.1.0.pbiviz](https://github.com/thalisreboucas/calendarthr/raw/main/dist/CalendarioTHR-1.1.0.pbiviz) |
+| 1.0.19 | [CalendarioTHR-1.0.19.pbiviz](https://github.com/thalisreboucas/calendarthr/raw/main/dist/CalendarioTHR-1.0.19.pbiviz) |
+| 1.0.18 | [CalendarioTHR-1.0.18.pbiviz](https://github.com/thalisreboucas/calendarthr/raw/main/dist/CalendarioTHR-1.0.18.pbiviz) |
+
 ## Instalar no Power BI
-Baixe o `.pbiviz` mais recente (pasta `dist` ou Releases) e, no Power BI Desktop, use
-Visualizações › ... › Importar um visual de um arquivo.
+1. Baixe o `.pbiviz` acima.
+2. No Power BI Desktop, em Visualizações, clique em **...** › **Importar um visual de um arquivo**.
+3. Selecione o arquivo baixado.
 
 ## Desenvolvimento
 ```bash
